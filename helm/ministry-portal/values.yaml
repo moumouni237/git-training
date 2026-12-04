@@ -1,7 +1,7 @@
 replicaCount: 1
 image:
-  repository: nginx
-  tag: "1.27-alpine"
+  repository: ministry-portal
+  tag: "base"
   pullPolicy: IfNotPresent
 service:
   name: ministry-portal-service
@@ -10,7 +10,7 @@ environment: base
 resources:
   requests:
     cpu: 10m
-    memory: 16Mi
+    memory: 32Mi
   limits:
-    cpu: 100m
-    memory: 64Mi
+    cpu: 200m
+    memory: 128Mi
