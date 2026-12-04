@@ -14,7 +14,7 @@ class PortalHandler(BaseHTTPRequestHandler):
         if self.path == "/health":
             self._send(200, b"OK")
         elif self.path == "/":
-            self._send(200, b"Ministry Administrative Services Portal")
+            self._send(200, b"Premiere modification du projet groupe 5")
         else:
             self._send(404, b"Not Found")
 
