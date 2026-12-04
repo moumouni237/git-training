@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: {{ .Values.service.name }}
+  labels:
+    app: ministry-portal
+spec:
+  type: ClusterIP
+  selector:
+    app: ministry-portal
+  ports:
+    - name: http
+      port: {{ .Values.service.port }}
+      targetPort: 80

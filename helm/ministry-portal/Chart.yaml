@@ -1,0 +1,6 @@
+apiVersion: v2
+name: ministry-portal
+description: Portail du ministere (lab) - nginx avec /health
+type: application
+version: 0.1.0
+appVersion: "1.0"

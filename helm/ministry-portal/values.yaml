@@ -1,0 +1,16 @@
+replicaCount: 1
+image:
+  repository: nginx
+  tag: "1.27-alpine"
+  pullPolicy: IfNotPresent
+service:
+  name: ministry-portal-service
+  port: 80
+environment: base
+resources:
+  requests:
+    cpu: 10m
+    memory: 16Mi
+  limits:
+    cpu: 100m
+    memory: 64Mi
